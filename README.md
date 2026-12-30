@@ -1,21 +1,36 @@
 # দিনলিপি (Dinlipi) 📅
 
-**Your Personal Daily Planner & Smart Reminder App.**
+<p align="center">
+  <img src="dinlipi-banner.jpeg" alt="Dinlipi App Banner" width="100%">
+</p>
 
-Dinlipi is a simple Android productivity application designed to help users organize their daily activities, manage tasks, and stay on track with timely reminders and alarms.
+<p align="center">
+  <strong>Your Personal Daily Planner & Smart Reminder App.</strong>
+</p>
 
-### ✨ Key Features
-- Create and manage daily tasks.
-- Schedule tasks with specific dates and times.
-- Receive timely alarm notifications.
-- Snooze reminders when needed.
-- Track completed and pending tasks.
-- Organize recurring activities.
-- Simple, user-friendly Bengali interface.
+<p align="center">
+  A simple yet powerful Android application to organize your daily activities, manage tasks, and never miss an important reminder.
+</p>
 
-### 🎓 About This Project
+<p align="center">
+  <a href="https://github.com/anon-review-2027/dinlipi-app/releases/download/v1.0.0/Dinlipi-debug.apk">
+    <img src="https://img.shields.io/badge/⬇%20Download%20APK-v1.0.0-4F46E5?style=for-the-badge&logo=android&logoColor=white" alt="Download Dinlipi APK">
+  </a>
+</p>
 
-Dinlipi was developed as a hands-on tutorial project for a book on **learning Artificial Intelligence through practical, hands-on experiences**.
+## ✨ Key Features
+
+- **Daily Task Management:** Create, edit, and manage your daily tasks.
+- **Smart Alarms:** Schedule reminders for specific dates and times.
+- **Alarm Notifications:** Get notified when it's time to complete a task.
+- **Snooze Reminders:** Postpone reminders when needed.
+- **Task Tracking:** Keep track of completed and pending activities.
+- **Recurring Tasks:** Organize regularly scheduled activities.
+- **Bengali Interface:** A simple and user-friendly Bengali-first experience.
+
+## 🎓 About This Project
+
+Dinlipi was developed as a hands-on tutorial project for a book focused on **learning Artificial Intelligence through practical experiences**.
 
 The project demonstrates how readers can use **Google AI Studio** to build practical Android applications that address their own everyday needs.
 
@@ -23,12 +38,23 @@ The objective is to help readers move beyond theoretical knowledge and develop p
 
 **Learn AI by doing. Build something useful. Create your own solutions.**
 
-### 📦 Installation
+## 📦 Installation
 
-Download the APK file from this repository and install it on your Android device.
+1. Click the **Download APK** button above.
+2. Download the APK file to your Android device.
+3. Allow installation from unknown sources if Android requests permission.
+4. Install the application and start organizing your day!
 
-*Note: Android may require permission to install applications from unknown sources.*
+## 🛠️ Built With
+
+- Google AI Studio
+- Android
+- AI-assisted application development
 
 ---
 
-*An educational project demonstrating practical AI-assisted Android app development using Google AI Studio.*
+<p align="center">
+  <strong>Dinlipi – Make Every Day Count.</strong>
+  <br>
+  <sub>An educational project demonstrating practical AI-assisted Android app development.</sub>
+</p>
